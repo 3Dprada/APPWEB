@@ -1,0 +1,11 @@
+Your selected colors:
+
+    Text: #000000 - rgb(0, 0, 0) - hsl(0, 0%, 0%)
+    Background: #fafef1 - rgb(250, 254, 241) - hsl(78, 87%, 97%)
+    Primary: #582ba1 - rgb(88, 43, 161) - hsl(263, 58%, 40%)
+    Secondary: #3bba85 - rgb(59, 186, 133) - hsl(155, 52%, 48%)
+    Accent: #5963cf - rgb(89, 99, 207) - hsl(235, 55%, 58%)
+
+Realtime Colors link for selected colors: https://www.realtimecolors.com/?colors=000000-fafef1-582ba1-3bba85-5963cf&fonts=Inter-Inter
+
+Thanks for using RealtimeColors.com!

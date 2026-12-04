@@ -1,0 +1,11 @@
+Your selected colors:
+
+    Text: #0d0d0d - rgb(13, 13, 13) - hsl(0, 0%, 5%)
+    Background: #ffffff - rgb(255, 255, 255) - hsl(0, 0%, 100%)
+    Primary: #743725 - rgb(116, 55, 37) - hsl(14, 52%, 30%)
+    Secondary: #c8d25b - rgb(200, 210, 91) - hsl(65, 57%, 59%)
+    Accent: #8ee60a - rgb(142, 230, 10) - hsl(84, 92%, 47%)
+
+Realtime Colors link for selected colors: https://www.realtimecolors.com/?colors=0d0d0d-ffffff-743725-c8d25b-8ee60a&fonts=Inter-Inter
+
+Thanks for using RealtimeColors.com!
