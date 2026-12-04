@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+    --color-primary: #582ba1;
+    --color-secondary: #3bba85;
+    --color-background: #fafef1;
+    --color-text: #000000;
+    --color-accent: #5963cf;
+
+    --color-primary-2: #743725;
+    --color-secondary-2: #c8d25b;
+    --color-background-2: #ffffff;
+    --color-text-2: #0d0d0d;
+    --color-accent-2: #8ee60a;
+
+    #F9F5EB, #EA5455, #F07B3F, #2D4059, #002B5B
+} /* fin del theme */
+
+--font-heading: 'Carter One', cursive;
+--font-body: 'Roboto', sans-serif;
